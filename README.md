@@ -1,6 +1,6 @@
 
 
-# Hi, Daniela Drew Granada! 👋
+# Hi, I'm Daniela Drew Granada! 👋
 
 <p align="center">
   <img src="Screenshot_20251105_135222.jpg" 
