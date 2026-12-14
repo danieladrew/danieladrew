@@ -3,7 +3,7 @@
 # Hi, Daniela Drew Granada! 👋
 
 <p align="center">
-  <img src="Screenshot_20251105_135222.webp" 
+  <img src="Screenshot_20251105_135222.jpg" 
        alt="Profile Picture" 
        width="200" 
        style="border-radius: 50%;">
