@@ -1,5 +1,13 @@
 
+
 # Hi, Daniela Drew Granada! 👋
+
+<p align="center">
+  <img src="Screenshot_20251105_135222.webp" 
+       alt="Profile Picture" 
+       width="200" 
+       style="border-radius: 50%;">
+</p>
 
 ## About Me
 I am Daniela Drew Granada, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech has started when I took the BS Information Technology program.
