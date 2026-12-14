@@ -18,7 +18,7 @@ I am Daniela Drew Granada, with a flair for coding and database management skill
 New Era University | 2025 - PRESENT
 
 **Humanities and Social Sciences (HUMSS) Strand**
-Pin aripad National High School | 2023 - 2025
+Pinaripad National High School | 2023 - 2025
 
 **Junior High School**
 Pinaripad National High School | 2019 - 2023
